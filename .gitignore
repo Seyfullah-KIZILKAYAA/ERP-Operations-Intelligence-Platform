@@ -1,0 +1,47 @@
+# Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Models (large binary files)
+models/*.pkl
+models/**/*.pkl
+
+# Data
+*.csv
+*.xlsx
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+postgres_data/
+
+# Power BI (optional - uncomment if .pbix is too large for git)
+# powerbi/*.pbix
+
+# Logs
+*.log
+logs/
+
+# Planning docs (keep in docs/)
+ERPO_Proje_Planning.docx
